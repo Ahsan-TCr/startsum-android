@@ -2,9 +2,9 @@
 -renamesourcefileattribute SourceFile
 
 # App entry point, updater, and utils
--keep class {{PACKAGE_NAME}}.MainActivity { *; }
--keep class {{PACKAGE_NAME}}.updater.** { *; }
--keep class {{PACKAGE_NAME}}.utils.** { *; }
+-keep class com.ahsantcr.startsum.MainActivity { *; }
+-keep class com.ahsantcr.startsum.updater.** { *; }
+-keep class com.ahsantcr.startsum.utils.** { *; }
 
 # OkHttp & Okio
 -dontwarn okhttp3.**

@@ -1,4 +1,4 @@
-package {{PACKAGE_NAME}}.ui.navigation
+package com.ahsantcr.startsum.ui.navigation
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -26,12 +26,12 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import {{PACKAGE_NAME}}.BuildConfig
-import {{PACKAGE_NAME}}.ui.components.AppTopBar
-import {{PACKAGE_NAME}}.ui.components.OfflineBanner
-import {{PACKAGE_NAME}}.utils.rememberIsOnline
+import com.ahsantcr.startsum.BuildConfig
+import com.ahsantcr.startsum.ui.components.AppTopBar
+import com.ahsantcr.startsum.ui.components.OfflineBanner
+import com.ahsantcr.startsum.utils.rememberIsOnline
 
-private const val NAV_STYLE = "{{NAV_STYLE}}"
+private const val NAV_STYLE = "BOTTOM_BAR"
 
 private sealed class NavTab(
     val route: String,
@@ -61,7 +61,7 @@ fun AppNavigation() {
             topBar = {
                 Column {
                     AppTopBar(
-                        title = if (currentTab == NavTab.Home) "{{APP_NAME}}" else currentTab.label
+                        title = if (currentTab == NavTab.Home) "Startsum" else currentTab.label
                     )
                     OfflineBanner(isOnline = isOnline)
                 }
@@ -115,7 +115,7 @@ fun AppNavigation() {
         Scaffold(
             topBar = {
                 Column {
-                    AppTopBar(title = "{{APP_NAME}}")
+                    AppTopBar(title = "Startsum")
                     OfflineBanner(isOnline = isOnline)
                 }
             }
@@ -135,7 +135,7 @@ fun HomeScreen(modifier: Modifier = Modifier) {
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(
-            text = "{{APP_NAME}}",
+            text = "Startsum",
             style = MaterialTheme.typography.headlineMedium,
             color = MaterialTheme.colorScheme.onBackground
         )
